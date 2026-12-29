@@ -1,0 +1,166 @@
+
+body.homepage {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    height: auto;
+    box-sizing: border-box;
+    background-image:
+        radial-gradient(circle at 75% 20%, #a8f7f5 0%, transparent 60%),
+        radial-gradient(circle at 30% 40%, #6D8CE1 0%, transparent 70%),
+        radial-gradient(circle at 10% 90%, #85c797 0%, transparent 50%);
+    font-family: 'Poppins', sans-serif;
+}
+
+.dashboard-actions {
+    width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.left-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.dashboard-btn {
+    display: inline-block;
+    padding: 10px 18px;
+    background-color: #06A27E;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.dashboard-btn:hover {
+    background-color: #05896b;
+}
+
+.logout-btn {
+    background-color: #6c757d;
+}
+
+.logout-btn:hover {
+    background-color: #5a6268;
+}
+
+#display-csv {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: white;
+    padding: 40px 20px;
+    width: 1200px;
+    min-height: 300px;
+    border-radius: 25px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    box-sizing: border-box;
+    flex-shrink: 0;
+}
+
+.upload-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+}
+
+.upload-section h2 {
+    margin-bottom: 0;
+}
+
+.upload-section p {
+    margin: 0;
+}
+
+#csv-upload-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+#csv-file {
+    padding: 10px;
+}
+
+.city-selection {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+#city-select {
+    padding: 10px;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.chart-section {
+    width: 100%;
+    max-width: 1100px;
+    margin-top: 30px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.chart-container {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    height: 350px;
+    overflow: hidden;
+}
+
+.chart-container canvas {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+.temperature-summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    width: 100%;
+    margin: 20px 0;
+}
+
+.summary-card {
+    background-color: #f4f8f7;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.summary-card h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.summary-card p {
+    font-size: 22px;
+    font-weight: bold;
+    color: #06A27E;
+    margin: 0;
+}
+
+#weather-summary {
+    margin-top: 20px;
+    text-align: center;
+    line-height: 1.6;
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Australian Weather | Dashboard</title>
+    <link rel="stylesheet" href="../static/css/index.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="../static/js/index.js" defer></script>
+</head>
+
+<body class="homepage">
+    <div class="dashboard-actions">
+        <div class="left-actions">
+            <button type="button" id="temperature-btn" class="dashboard-btn">Temperature Trends</button>
+            <button type="button" id="rainfall-btn" class="dashboard-btn">Rainfall Patterns</button>
+            <button type="button" id="weather-prediction-btn" class="dashboard-btn">Weather Prediction</button>
+        </div>
+
+        <button id="logout-btn" class="dashboard-btn logout-btn">Logout</button>
+    </div>
+
+    <div id="display-csv">
+        <div class="upload-section">
+            <h2>Weather Data Dashboard</h2>
+            <p>Upload the Weather Training Data.csv file to get started.</p>
+
+            <form id="csv-upload-form" enctype="multipart/form-data">
+                <input type="file" id="csv-file" name="csv-file" accept=".csv" required>
+                <button type="submit" class="dashboard-btn">Upload CSV</button>
+            </form>
+            <p id="upload-result"></p>
+        </div>
+
+        <div id="city-selection" class="city-selection">
+            <label for="city-select">Select a City:</label>
+            <select id="city-select">
+                <option value="">Choose a city</option>
+            </select>
+        </div>
+
+        <div class="chart-section">
+            <h2 id="chart-title">Average Temperature by Location</h2>
+
+            <div class="temperature-summary">
+                <div class="summary-card">
+                    <h3 id="summary-title-1">Average Minimum</h3>
+                    <p id="average-min-temp">--</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3 id="summary-title-2">Average Maximum</h3>
+                    <p id="average-max-temp">--</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3 id="summary-title-3">Average Temperature</h3>
+                    <p id="average-temp">--</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3 id="summary-title-4">Total Records</h3>
+                    <p id="total-records">--</p>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <canvas id="temperature-chart"></canvas>
+            </div>
+
+            <p id="weather-summary"></p>
+        </div>
+    </div>
+</body>
+</html>
